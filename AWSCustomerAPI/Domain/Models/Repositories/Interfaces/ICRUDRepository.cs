@@ -1,10 +1,10 @@
-﻿using AWSCustomerAPI.Domain.Models.Repositories.Interfaces;
+﻿using CustomerAPI.Domain.Models.Repositories.Interfaces;
 using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
 
-namespace AWSCustomerAPI.Models.Repositories
+namespace CustomerAPI.Models.Repositories
 {
     public interface ICRUDRepository<T> :
         IRepositoryCreateDelete<T>,

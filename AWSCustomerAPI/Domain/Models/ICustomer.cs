@@ -1,5 +1,5 @@
 ﻿
-namespace AWSCustomerAPI.Models
+namespace CustomerAPI.Models
 {
     public interface ICustomer
     {

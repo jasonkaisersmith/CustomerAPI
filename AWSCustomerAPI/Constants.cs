@@ -1,4 +1,4 @@
-namespace AWSCustomerAPI.Constants
+namespace CustomerAPI.Constants
 {
     public static class AppSettings
     {

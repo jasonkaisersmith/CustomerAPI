@@ -1,4 +1,4 @@
-﻿namespace AWSCustomerAPI
+﻿namespace CustomerAPI
 {
     public static class Utils
     {

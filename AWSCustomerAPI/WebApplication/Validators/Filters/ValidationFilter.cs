@@ -1,4 +1,4 @@
-﻿using AWSCustomerAPI.Validators.ErrorResponses;
+﻿using CustomerAPI.Validators.ErrorResponses;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.Filters;
 using System;
@@ -6,7 +6,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
 
-namespace AWSCustomerAPI.Validators.Filters
+namespace CustomerAPI.Validators.Filters
 {
     public class ValidationFilter : IAsyncActionFilter
     {

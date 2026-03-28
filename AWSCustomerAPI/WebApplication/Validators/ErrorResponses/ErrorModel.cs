@@ -1,4 +1,4 @@
-﻿namespace AWSCustomerAPI.Validators.ErrorResponses
+﻿namespace CustomerAPI.Validators.ErrorResponses
 {
     public class ErrorModel
     {

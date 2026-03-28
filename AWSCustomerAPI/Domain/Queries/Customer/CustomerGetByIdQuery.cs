@@ -1,12 +1,12 @@
-﻿using AWSCustomerAPI.Contracts.V1;
-using AWSCustomerAPI.Contracts.V1.Responses;
+﻿using CustomerAPI.Contracts.V1;
+using CustomerAPI.Contracts.V1.Responses;
 using MediatR;
 using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
 
-namespace AWSCustomerAPI.Queries
+namespace CustomerAPI.Queries
 {
     public class CustomerGetByIdQuery : IRequest<SingleResponseWrapper>
     {

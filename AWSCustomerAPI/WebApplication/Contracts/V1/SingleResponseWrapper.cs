@@ -1,10 +1,10 @@
-﻿using AWSCustomerAPI.Contracts.V1.Responses;
+﻿using CustomerAPI.Contracts.V1.Responses;
 using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
 
-namespace AWSCustomerAPI.Contracts.V1
+namespace CustomerAPI.Contracts.V1
 {
     public class SingleResponseWrapper : ResponseWrapperBase
     {

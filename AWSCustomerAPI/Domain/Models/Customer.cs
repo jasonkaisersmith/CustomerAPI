@@ -1,6 +1,6 @@
 using Newtonsoft.Json;
 
-namespace AWSCustomerAPI.Models
+namespace CustomerAPI.Models
 {
     public class Customer : ICustomer
     {

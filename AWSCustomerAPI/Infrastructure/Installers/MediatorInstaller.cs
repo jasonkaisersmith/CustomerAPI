@@ -1,9 +1,9 @@
-﻿using AWSCustomerAPI.PipelineBehaviours;
+﻿using CustomerAPI.PipelineBehaviours;
 using MediatR;
 using MediatR.Pipeline;
 using System;
 
-namespace AWSCustomerAPI.Installers
+namespace CustomerAPI.Installers
 {
     public class MediatorInstaller : IInstaller
     {

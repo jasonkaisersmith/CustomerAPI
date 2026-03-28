@@ -1,8 +1,8 @@
-﻿using AWSCustomerAPI.Commands;
-using AWSCustomerAPI.Contracts.V1;
-using AWSCustomerAPI.Contracts.V1.Responses;
-using AWSCustomerAPI.Models;
-using AWSCustomerAPI.Models.Repositories;
+﻿using CustomerAPI.Commands;
+using CustomerAPI.Contracts.V1;
+using CustomerAPI.Contracts.V1.Responses;
+using CustomerAPI.Models;
+using CustomerAPI.Models.Repositories;
 using Mapster;
 using MediatR;
 using Microsoft.Extensions.Logging;
@@ -12,7 +12,7 @@ using System.Linq;
 using System.Threading;
 using System.Threading.Tasks;
 
-namespace AWSCustomerAPI.Handlers
+namespace CustomerAPI.Handlers
 {
     public class CustomerUpdateHandler : IRequestHandler<CustomerUpdateCommand, SingleResponseWrapper>
     {

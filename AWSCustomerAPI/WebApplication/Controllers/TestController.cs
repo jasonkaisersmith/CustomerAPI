@@ -1,6 +1,6 @@
-﻿using AWSCustomerAPI.Commands;
-using AWSCustomerAPI.Contracts.V1.Responses;
-using AWSCustomerAPI.Queries;
+﻿using CustomerAPI.Commands;
+using CustomerAPI.Contracts.V1.Responses;
+using CustomerAPI.Queries;
 using MediatR;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
@@ -9,7 +9,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
 
-namespace AWSCustomerAPI.Controllers
+namespace CustomerAPI.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]

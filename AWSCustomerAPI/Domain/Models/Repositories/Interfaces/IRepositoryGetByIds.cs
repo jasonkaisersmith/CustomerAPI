@@ -1,7 +1,7 @@
 ﻿using System.Collections.Generic;
 using System.Threading.Tasks;
 
-namespace AWSCustomerAPI.Models.Repositories
+namespace CustomerAPI.Models.Repositories
 {
     public interface IRepositoryGetByIds<T>
     {

@@ -1,5 +1,5 @@
 ﻿
-namespace AWSCustomerAPI.Contracts.V1.Responses
+namespace CustomerAPI.Contracts.V1.Responses
 {
     public class CustomerResponse : CustomerEntityBaseResponse
     {

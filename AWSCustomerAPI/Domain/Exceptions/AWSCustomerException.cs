@@ -1,4 +1,4 @@
-namespace AWSCustomerAPI.Domain.Exceptions
+namespace CustomerAPI.Domain.Exceptions
 {
     public abstract class CustomerException : Exception
     {

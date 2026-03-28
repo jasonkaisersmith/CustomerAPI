@@ -1,12 +1,12 @@
-﻿using AWSCustomerAPI.Commands;
-using AWSCustomerAPI.Contracts.V1.Requests;
-using AWSCustomerAPI.Contracts.V1.Responses;
-using AWSCustomerAPI.Models;
+﻿using CustomerAPI.Commands;
+using CustomerAPI.Contracts.V1.Requests;
+using CustomerAPI.Contracts.V1.Responses;
+using CustomerAPI.Models;
 using Mapster;
 using MapsterMapper;
 using System.Reflection;
 
-namespace AWSCustomerAPI.Installers
+namespace CustomerAPI.Installers
 {
     public class MapperInstaller : IInstaller
     {

@@ -8,7 +8,7 @@ using System.Reflection;
 using System.Threading;
 using System.Threading.Tasks;
 
-namespace AWSCustomerAPI.PipelineBehaviours
+namespace CustomerAPI.PipelineBehaviours
 {
     public class LoggingBehaviour<TRequest, TResponse> : IPipelineBehavior<TRequest, TResponse>
         where TRequest : MediatR.IRequest<TResponse>

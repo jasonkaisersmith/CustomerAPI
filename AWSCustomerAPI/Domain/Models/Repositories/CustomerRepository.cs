@@ -1,6 +1,6 @@
 using System.Collections.Concurrent;
 
-namespace AWSCustomerAPI.Models.Repositories
+namespace CustomerAPI.Models.Repositories
 {
     /// <summary>
     /// In-memory implementation of ICustomerRepository.

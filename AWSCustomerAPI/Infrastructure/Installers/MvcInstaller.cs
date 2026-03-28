@@ -1,4 +1,4 @@
-﻿using AWSCustomerAPI.Validators.Filters;
+﻿using CustomerAPI.Validators.Filters;
 using FluentValidation.AspNetCore;
 using Microsoft.OpenApi.Models;
 using Newtonsoft.Json.Converters;
@@ -6,7 +6,7 @@ using System;
 using System.Collections.Generic;
 using System.Text;
 
-namespace AWSCustomerAPI.Installers
+namespace CustomerAPI.Installers
 {
     public class MvcInstaller : IInstaller
     {

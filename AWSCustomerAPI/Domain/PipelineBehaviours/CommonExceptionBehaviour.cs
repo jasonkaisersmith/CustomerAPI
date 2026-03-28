@@ -1,9 +1,9 @@
-using AWSCustomerAPI.Contracts.V1;
-using AWSCustomerAPI.Domain.Exceptions;
+using CustomerAPI.Contracts.V1;
+using CustomerAPI.Domain.Exceptions;
 using Newtonsoft.Json;
 using System.Net;
 
-namespace AWSCustomerAPI.PipelineBehaviours
+namespace CustomerAPI.PipelineBehaviours
 {
     public class CommonExceptionBehaviour
     {

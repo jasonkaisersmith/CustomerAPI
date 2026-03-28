@@ -1,7 +1,7 @@
-﻿using AWSCustomerAPI.Domain.Models.Repositories.Interfaces;
-using AWSCustomerAPI.Models.Repositories;
+﻿using CustomerAPI.Domain.Models.Repositories.Interfaces;
+using CustomerAPI.Models.Repositories;
 
-namespace AWSCustomerAPI.Models.Repositories
+namespace CustomerAPI.Models.Repositories
 {
     public interface ICustomerRepository :
         IRepositoryCreateDelete<Customer>,

@@ -1,8 +1,8 @@
-﻿using AWSCustomerAPI.Commands;
-using AWSCustomerAPI.Contracts.V1.Requests;
+﻿using CustomerAPI.Commands;
+using CustomerAPI.Contracts.V1.Requests;
 using FluentValidation;
 
-namespace AWSCustomerAPI.Validators
+namespace CustomerAPI.Validators
 {
     public class DeleteCustomerValidator : AbstractValidator<CustomerDeleteCommand>
     {

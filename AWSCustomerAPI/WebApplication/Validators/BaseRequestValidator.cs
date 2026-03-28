@@ -1,9 +1,9 @@
-﻿using AWSCustomerAPI.Commands;
-using AWSCustomerAPI.Contracts.V1.Requests;
-using AWSCustomerAPI.Contracts.V1.Responses;
+﻿using CustomerAPI.Commands;
+using CustomerAPI.Contracts.V1.Requests;
+using CustomerAPI.Contracts.V1.Responses;
 using FluentValidation;
 
-namespace AWSCustomerAPI.Validators
+namespace CustomerAPI.Validators
 {
     public class BaseRequestValidator : AbstractValidator<CustomerEntityBaseRequest>
     {

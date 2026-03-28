@@ -1,4 +1,4 @@
-﻿namespace AWSCustomerAPI.Domain.Models.Repositories.Interfaces
+﻿namespace CustomerAPI.Domain.Models.Repositories.Interfaces
 {
     public interface IRepositoryGetById<T>
     {

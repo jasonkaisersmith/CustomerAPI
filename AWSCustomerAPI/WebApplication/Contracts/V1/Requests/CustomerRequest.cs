@@ -1,5 +1,5 @@
 ﻿
-namespace AWSCustomerAPI.Contracts.V1.Requests
+namespace CustomerAPI.Contracts.V1.Requests
 {
     public class CustomerRequest: CustomerEntityBaseRequest
     {

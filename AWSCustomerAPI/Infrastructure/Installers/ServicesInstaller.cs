@@ -1,4 +1,4 @@
-namespace AWSCustomerAPI.Installers
+namespace CustomerAPI.Installers
 {
     public class ServicesInstaller : IInstaller
     {

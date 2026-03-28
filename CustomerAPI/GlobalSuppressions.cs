@@ -6,4 +6,4 @@ using System.Diagnostics.CodeAnalysis;
 [assembly: SuppressMessage("Usage", "CA2254:Template should be a static expression",
     Justification = "<Pending>",
     Scope = "member",
-    Target = "~M:CustomerAPI.Handlers.CustomerCreateHandler.Handle(AWSCustomerAPI.Commands.CustomerCreateCommand,System.Threading.CancellationToken)~System.Threading.Tasks.Task{AWSCustomerAPI.Contracts.V1.SingleResponseWrapper}")]
+    Target = "~M:CustomerAPI.Handlers.CustomerCreateHandler.Handle(CustomerAPI.Commands.CustomerCreateCommand,System.Threading.CancellationToken)~System.Threading.Tasks.Task{CustomerAPI.Contracts.V1.SingleResponseWrapper}")]
